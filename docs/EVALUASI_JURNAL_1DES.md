@@ -99,9 +99,44 @@ Foto tanpa keluaran dihitung CER 1,0.
 - Ukuran sampel kecil: 13 foto positif, sehingga 1 foto = 7,7 poin.
 - Semua foto berasal dari Wikimedia Commons, bukan dari kamera aplikasi.
 
+## E4. Waktu di ponsel (diukur 30 Nov 2026)
+
+**Cara ukur:**
+- Farrel membuka `aksara-lens.vercel.app/scan?debug` di ponsel Android (Chrome, WebGPU, 8 inti) dan memotret **layar laptop** yang menampilkan foto C-pengembangan.
+- Satu scan = satu screenshot. Total ada 93 screenshot (folder Drive "Hasil Scan"). Angka `total ... ms` dibaca dari tiap screenshot.
+- Yang tidak dihitung:
+  - layar kamera yang masih menampilkan debug scan sebelumnya;
+  - satu berkas ganda.
+- C05, C06, dan C11 (font hias) dilewati karena tidak terbaca.
+- Rekaman per scan: `docs/random/jurnal_1des/hp_waktu.tsv` dan `hp_waktu.json`.
+
+| Kelompok | n scan | Rata-rata | Median | P90 | Maks |
+| --- | --- | --- | --- | --- | --- |
+| Semua | 87 | 4,12 dtk | 3,22 dtk | 5,27 dtk | 30,38 dtk |
+| Tanpa C13 (tabel) | 85 | 3,61 dtk | 3,21 dtk | 4,86 dtk | 8,37 dtk |
+
+**Sebaran (tanpa C13):** 77 dari 85 scan selesai ≤ 5 dtk; 24 dari 85 scan selesai ≤ 3 dtk.
+
+| Foto | n | Median | Bacaan tepat | CER Latin |
+| --- | --- | --- | --- | --- |
+| C01 | 19 | 3,01 dtk | 16/18 | 0,04 |
+| C03 | 10 | 2,98 dtk | 8/10 | 0,02 |
+| C07 | 10 | 2,97 dtk | 10/10* | 0,00* |
+| C09 | 8 | 3,28 dtk | 0/8 | 0,40 |
+| C13 | 2 | 26,0 dtk | — | — |
+| C19 | 9 | 4,02 dtk | 2/9 | 0,13 |
+| C22 | 9 | 3,52 dtk | 0/9 | 0,51 |
+| C25 | 10 | 3,42 dtk | 4/10 | 0,11 |
+| C28 | 10 | 5,35 dtk | 0/10 | 0,22 |
+
+\* C07 dibandingkan dengan bentuk Latin aplikasi "cêmarahalbêr". Label Set C menulis "cê-ma-ra-al-bêr" (ꦲ dibaca "a").
+
+**Catatan:**
+- **C13 (tabel aksara) lambat:** 21,6 dan 30,4 dtk. Ada 15–16 potongan yang dibaca dan waktu baca mencapai 17–27 dtk. Penyebabnya foto padat teks, bukan foto papan biasa.
+- **Waktu C28 naik:** dari 3,7 ke 5–8 dtk. Pada waktu yang sama, ponsel berpindah dari Wi-Fi ke 5G dan baterai turun dari 77 ke 72%. Inferensi tetap di perangkat, jadi penyebab yang lebih mungkin adalah pelambatan termal setelah sekitar 80 scan beruntun; ini belum diuji.
+- **Akurasi ini bukan pengganti Tabel 2:** foto diambil dari layar laptop (ada moiré dan silau), dan setiap foto dipotret berulang kali.
+
 ## Belum diukur
 
-Butuh Farrel dan ponsel:
-
-- **E4:** waktu di ponsel.
-- **Gambar 3 dan 4:** screenshot, dengan foto dari C-pengembangan.
+- **Gambar 3 dan 4:** pilih dari screenshot di Drive, misalnya C07 (10/10 tepat) atau C01.
+- **Merek dan tipe ponsel:** dicatat oleh Farrel.
