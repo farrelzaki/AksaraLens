@@ -102,7 +102,7 @@ Foto tanpa keluaran dihitung CER 1,0.
 ## E4. Waktu di ponsel (diukur 30 Nov 2026)
 
 **Cara ukur:**
-- Farrel membuka `aksara-lens.vercel.app/scan?debug` di ponsel Tecno Camon 15 Pro (Android, Chrome, WebGPU, 8 inti; tipe menurut Farrel, belum dicocokkan dengan Setelan > Tentang ponsel) dan memotret **layar laptop** yang menampilkan foto C-pengembangan.
+- Farrel membuka `aksara-lens.vercel.app/scan?debug` di ponsel TECNO CAMON 50 Pro 5G (model CN7c, MediaTek Dimensity 7400 Ultimate, RAM 8 GB, HiOS 16.3.0; Chrome, WebGPU, 8 inti) dan memotret **layar laptop** yang menampilkan foto C-pengembangan.
 - Satu scan = satu screenshot. Total ada 93 screenshot (folder Drive "Hasil Scan"). Angka `total ... ms` dibaca dari tiap screenshot.
 - Yang tidak dihitung:
   - layar kamera yang masih menampilkan debug scan sebelumnya;
@@ -136,6 +136,6 @@ Foto tanpa keluaran dihitung CER 1,0.
 - **Waktu C28 naik:** dari 3,7 ke 5–8 dtk. Pada waktu yang sama, ponsel berpindah dari Wi-Fi ke 5G dan baterai turun dari 77 ke 72%. Inferensi tetap di perangkat, jadi penyebab yang lebih mungkin adalah pelambatan termal setelah sekitar 80 scan beruntun; ini belum diuji.
 - **Akurasi ini bukan pengganti Tabel 2:** foto diambil dari layar laptop (ada moiré dan silau), dan setiap foto dipotret berulang kali.
 
-## Belum diukur
+## Gambar
 
-- **Gambar 3 dan 4:** pilih dari screenshot di Drive, misalnya C07 (10/10 tepat) atau C01.
+- **Gambar 3 dan 4:** dipotong dari screenshot E4 agar baris debug tidak tampil: C01 (`Screenshot_20261130-160308`, 2,51 dtk, "ratangajahmada") dan C07 (`Screenshot_20261130-160948`, 3,10 dtk, "cêmarahalbêr"). Berkas: `docs/random/jurnal_1des/gambar3_C01.jpg`, `gambar4_C07.jpg`.
