@@ -102,7 +102,7 @@ Foto tanpa keluaran dihitung CER 1,0.
 ## E4. Waktu di ponsel (diukur 30 Nov 2026)
 
 **Cara ukur:**
-- Farrel membuka `aksara-lens.vercel.app/scan?debug` di ponsel Android (Chrome, WebGPU, 8 inti) dan memotret **layar laptop** yang menampilkan foto C-pengembangan.
+- Farrel membuka `aksara-lens.vercel.app/scan?debug` di ponsel Tecno Camon 15 Pro (Android, Chrome, WebGPU, 8 inti; tipe menurut Farrel, belum dicocokkan dengan Setelan > Tentang ponsel) dan memotret **layar laptop** yang menampilkan foto C-pengembangan.
 - Satu scan = satu screenshot. Total ada 93 screenshot (folder Drive "Hasil Scan"). Angka `total ... ms` dibaca dari tiap screenshot.
 - Yang tidak dihitung:
   - layar kamera yang masih menampilkan debug scan sebelumnya;
@@ -139,4 +139,3 @@ Foto tanpa keluaran dihitung CER 1,0.
 ## Belum diukur
 
 - **Gambar 3 dan 4:** pilih dari screenshot di Drive, misalnya C07 (10/10 tepat) atau C01.
-- **Merek dan tipe ponsel:** dicatat oleh Farrel.
